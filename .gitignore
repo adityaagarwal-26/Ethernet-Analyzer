@@ -1,0 +1,18 @@
+
+# Object files and compiled binaries
+*.o
+ethernet_analyzer
+tests/test_packets
+
+# Generated output
+output/*.csv
+output/*.txt
+
+# PCAP captures (avoid committing large or private captures)
+*.pcap
+*.pcapng
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
